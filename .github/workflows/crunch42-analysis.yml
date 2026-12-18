@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
       - name: 42Crunch REST API Static Security Testing
-        uses: 42Crunch/api-security-audit-action@v4
+        uses: 42Crunch/api-security-audit-action@v5
         with:
           api-token: ${{ secrets.API_TOKEN }}
           min-score: 75
